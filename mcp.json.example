@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "freshdesk": {
+      "command": "node",
+      "args": ["mcp-freshdesk/dist/index.js"],
+      "env": {
+        "FRESHDESK_DOMAIN": "tu-subdominio",
+        "FRESHDESK_API_KEY": "tu-api-key-de-freshdesk"
+      }
+    }
+  }
+}
